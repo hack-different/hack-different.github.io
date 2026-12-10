@@ -53,6 +53,16 @@ Hack Different's meetups, from conference get-togethers to local hangouts, are o
 [AudienceKit](https://audiencekit.io). Organizers manage the community's venues and events in the
 [Hack Different console](https://admin.hackdiffe.rent), and can sign in with Discord.
 
+## Research Tools
+
+Projects from the wider community that we recommend for Apple security research.
+
+### [darwin-vm](https://github.com/jprx/darwin-vm) - Emulated iOS and macOS kernels
+
+An MIT-licensed emulator built on [qemu-sptm](https://github.com/jprx/qemu-sptm), a fork of QEMU.  It boots iOS and
+macOS 26 and 27 kernels for A14 through A19 iPhones and M1 through M5 Macs, emulating SPTM, TXM and MIE, with GDB
+support for kernel debugging.  It boots to a root shell; there is no GUI, GPU or display.
+
 ## Apple Knowledge
 
 [Access the Knowledge](https://docs.hackdiffe.rent/)
