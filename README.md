@@ -4,6 +4,11 @@ A community built around all jailbreaks, reverse engineering and security for Ap
 was created by the core [checkra1n](https://checkra.in) team but is owned by the community (in part due to `checkm8`
 being a useful tool for research for years to come).
 
+## Community wiki
+
+[Search the wiki](https://hackdiffe.rent/knowledge) or read
+[Site info](SITE-INFO.md) to learn how to propose a correction, review a change and trace a record to its source.
+
 ## The Hack Different App
 
 Our app brings the community's events, meetups and venues to your pocket, on iPhone and Android.
